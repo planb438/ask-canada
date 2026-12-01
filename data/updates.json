@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:14Z",
+ "updated": "2026-12-01T00:05Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,33 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Minister Champagne signs the Articles of Agreement to establish the DSRB and strengthens economic ties with Europe",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html",
+   "teaser": "In an increasingly uncertain and divided world, Canada is bringing like-minded partners together to mobilize capital for collective security. It is leading the establishment of the Defence, Security and Resilience Bank (DSRB), a new multilateral financial institution that will unlock long-term public and private financing to help expand defence production, strengthen supply chains, and support greater investment in defence, security and resilience.",
+   "published": "2026-11-30",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "title": "Canada Border Services Agency launches new operational vessel in Saint John, New Brunswick",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/11/canada-border-services-agency-launches-new-operational-vessel-in-saint-john-new-brunswick.html",
+   "teaser": "Canada Border Services Agency launches new operational vessel in Saint John, New Brunswick",
+   "published": "2026-11-30",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "title": "Joint Declaration on the Defence, Security and Resilience Bank",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/11/joint-declaration-on-the-defence-security-and-resilience-bank.html",
+   "teaser": "Today, Albania, Belgium, Canada, Greece, Latvia, Luxembourg, Romania, Türkiye and Ukraine, gathered in Luxembourg to sign the Defence, Security and Resilience Bank’s (DSRB) Articles of Agreement.",
+   "published": "2026-11-30",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-01"
+  },
   {
    "title": "Secretary of State McLean and Secretary of State Sahota announcing funding to help protect Ontario seniors from elder abuse",
    "link": "https://www.canada.ca/en/employment-social-development/news/2026/11/secretary-of-state-mclean-and-secretary-of-state-sahota-announcing-funding-to-help-protect-ontario-seniors-from-elder-abuse.html",
