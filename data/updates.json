@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:05Z",
+ "updated": "2026-12-02T09:02Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,33 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Remarks by the Honourable François-Philippe Champagne, Minister of Finance and National Revenue of Canada on the signing of the founding Articles of Agreement of the Defence, Security and Resilience Bank",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/remarks-by-the-honourable-francois-philippe-champagne-minister-of-finance-and-national-revenue-of-canada.html",
+   "teaser": "What we are signing today is more than an agreement to establish a new financial institution. It is a commitment to invest together in our security, strengthen the industries that support it, and build greater resilience among our allies and partners.",
+   "published": "2026-12-01",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "title": "Samuel De Champlain Bridge: Special Illumination for World AIDS Day and Indigenous AIDS Awareness Week",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/samuel-de-champlain-bridge-special-illumination-for-world-aids-day-and-indigenous-aids-awareness-week.html",
+   "teaser": "This evening, the Samuel De Champlain Bridge will be lit up in red from sunset to 1:00 a.m. for World AIDS Day and Indigenous AIDS Awareness Week.",
+   "published": "2026-12-01",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "title": "Message from the Minister of Health and the Minister of Indigenous Services on World AIDS Day and Indigenous Peoples and HIV/AIDS Awareness Week",
+   "link": "https://www.canada.ca/en/public-health/news/2026/11/message-from-the-minister-of-health-and-the-minister-of-indigenous-services-on-world-aids-day-and-indigenous-peoples-and-hivaids-awareness-week.html",
+   "teaser": "As we mark World AIDS Day and the beginning of Indigenous Peoples and HIV/AIDS Awareness Week, we remember those who have lost their lives to AIDS-related illnesses and recognize the strength, leadership, and resilience of people living with HIV whose contributions continue to shape Canada's response. This year’s theme, “Ending AIDS starts with access,” highlights the importance of providing everyone with equitable access to the services, treatment, and resources they need. We stand in solidarity with communities in Canada and around the world working to advance HIV prevention, testing, treatment, care, and support for all.",
+   "published": "2026-12-01",
+   "topic": "Health",
+   "source": "Public Health Agency",
+   "first_seen": "2026-12-02"
+  },
   {
    "title": "Minister Champagne signs the Articles of Agreement to establish the DSRB and strengthens economic ties with Europe",
    "link": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html",
