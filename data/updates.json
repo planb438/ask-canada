@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:02Z",
+ "updated": "2026-12-03T13:26Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,33 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Federal government invests in water resiliency on Salt Spring Island",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-water-resiliency-on-salt-spring-island.html",
+   "teaser": "Improved access to more reliable water services will support housing development across Salt Spring Island after an investment of more than $6.7 million from the federal government.",
+   "published": "2026-12-02",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "title": "CBSA launches new operational vessel in Saint John, New Brunswick",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/11/cbsa-launches-new-operational-vessel-in-saint-john-new-brunswick.html",
+   "teaser": "CBSA launches new operational vessel in Saint John, New Brunswick",
+   "published": "2026-12-02",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "title": "CBSA launches new operational vessel in Saint John, New Brunswick",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/11/backgrounder-for-immediate-release-mv-samaqan-sentinel.html",
+   "teaser": "M/V Samaqan Sentinel",
+   "published": "2026-12-02",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-03"
+  },
   {
    "title": "Remarks by the Honourable François-Philippe Champagne, Minister of Finance and National Revenue of Canada on the signing of the founding Articles of Agreement of the Defence, Security and Resilience Bank",
    "link": "https://www.canada.ca/en/department-finance/news/2026/12/remarks-by-the-honourable-francois-philippe-champagne-minister-of-finance-and-national-revenue-of-canada.html",
