@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:26Z",
+ "updated": "2026-12-04T19:44Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,132 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Building Canada strong by investing in the Yarmouth Golf and Curling Centre",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-yarmouth-golf-and-curling-centre.html",
+   "teaser": "Building a strong Canada starts with investing in the modern and reliable infrastructure that makes it possible to increase housing supply and create resilient communities.",
+   "published": "2026-12-04",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "The CBSA launches investigations into the alleged dumping and subsidizing of low-voltage aluminum and copper electric power cables from China",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/the-cbsa-launches-investigations-into-the-alleged-dumping-and-subsidizing-of-low-voltage-aluminum-and-copper-electric-power-cables-from-china.html",
+   "teaser": "The CBSA launches investigations into the alleged dumping and subsidizing of low-voltage aluminum and copper electric power cables from China",
+   "published": "2026-12-04",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Build Canada Homes supports Edmonton's largest Indigenous-led affordable housing developments",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/build-canada-homes-supports-edmontons-largest-indigenous-led-affordable-housing-developments.html",
+   "teaser": "Through Build Canada Homes, the Government of Canada is taking action to increase housing supply and accelerate the construction of affordable homes for Canadians.",
+   "published": "2026-12-04",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Infrastructure Announcement in Bois-Joli",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-bois-joli.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Guillaume Deschênes-Thériault, Member of Parliament for Madawaska—Restigouche, the Honourable Gilles LePage, Minister of Environment and Climate Change and Minister responsible for the Regional Development Corporation, and His Worship Mario Pelletier, Mayor of the Village of Bois-Joli.",
+   "published": "2026-12-04",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Government of Canada strengthens access to oral health care in Saskatchewan",
+   "link": "https://www.canada.ca/en/health-canada/news/2026/12/government-of-canada-strengthens-access-to-oral-health-care-in-saskatchewan.html",
+   "teaser": "Today, the Honourable Buckley Belanger, Secretary of State for Rural Development, on behalf of the Honourable Marjorie Michel, Minister of Health, announced more than $1.4 million in funding for two Oral Health Access Fund (OHAF) projects in Saskatchewan to strengthen access to dental care.",
+   "published": "2026-12-04",
+   "topic": "Health",
+   "source": "Health Canada",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Federal and provincial governments invest in the Lake Milo Trail in Yarmouth",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-and-provincial-governments-invest-in-the-lake-milo-trail-in-yarmouth.html",
+   "teaser": "Yarmouth County is becoming more connected, accessible, and pedestrian and cyclist friendly after an investment of more than $10.1 million from the federal, provincial, and municipal governments that will support active transportation in the community.",
+   "published": "2026-12-04",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Joint statement on International Volunteer Day",
+   "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/joint-statement-on-international-volunteer-day.html",
+   "teaser": "Joint statement on International Volunteer Day",
+   "published": "2026-12-04",
+   "topic": "Jobs & benefits",
+   "source": "ESDC / Service Canada",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Government of Canada to make an announcement about strengthening access to oral health care in Saskatoon",
+   "link": "https://www.canada.ca/en/health-canada/news/2026/12/government-of-canada-to-make-an-announcement-about-strengthening-access-to-oral-health-care-in-saskatoon.html",
+   "teaser": "The Honourable Buckley Belanger, Secretary of State for Rural Development, and Member of Parliament for Desnethé—Missinippi—Churchill River, on behalf of the Honourable Marjorie Michel, Minister of Health, will make an announcement about improving access to oral health care.",
+   "published": "2026-12-03",
+   "topic": "Health",
+   "source": "Health Canada",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "New funding to help persons with disabilities to find and keep good jobs",
+   "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/new-funding-to-help-persons-with-disabilities-to-find-and-keep-good-jobs.html",
+   "teaser": "New funding to help persons with disabilities to find and keep good jobs",
+   "published": "2026-12-03",
+   "topic": "Jobs & benefits",
+   "source": "ESDC / Service Canada",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Statement by the Honourable Patty Hajdu on International Day of Persons with Disabilities",
+   "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/statement-by-the-honourable-patty-hajdu-on-international-day-of-persons-with-disabilities.html",
+   "teaser": "The Honourable Patty Hajdu, Minister of Jobs and Families and Minister responsible for the Federal Economic Development Agency for Northern Ontario issued the following statement.",
+   "published": "2026-12-03",
+   "topic": "Jobs & benefits",
+   "source": "ESDC / Service Canada",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Infrastructure Announcement in Yarmouth",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-yarmouth0.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Chris d’Entremont, Member of Parliament for Acadie–Annapolis and Aaron Sweeney of the Yarmouth Golf and Curling Centre.",
+   "published": "2026-12-03",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Federal government invests in active transportation infrastructure in New Westminster",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-active-transportation-infrastructure-in-new-westminster.html",
+   "teaser": "The City of New Westminster will benefit from safer active transportation, enhanced accessibility, improved neighbourhood connectivity after an investment of up to $4.3 million from the federal government.",
+   "published": "2026-12-03",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Infrastructure Announcement in Yarmouth",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-yarmouth.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Chris d’Entremont, Member of Parliament for Acadie–Annapolis; Nick Hilton, Member of the Legislative Assembly for Yarmouth; and John Cunningham, Warden of the Municipality of the District of Yarmouth.",
+   "published": "2026-12-03",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Housing Announcement in Edmonton",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/housing-announcement-in-edmonton.html",
+   "teaser": "Members of the media are invited to a housing announcement with Matt Jeneroux, Member of Parliament for Edmonton Riverbend, Andrew Knack, Mayor of Edmonton, Melody Lepine, Chief of the Mikisew Cree First Nation, Jeff Epp, CEO Mikisew Group, and Nigel Furgus, President and CEO - Paragon Living.",
+   "published": "2026-12-03",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-04"
+  },
   {
    "title": "Federal government invests in water resiliency on Salt Spring Island",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-water-resiliency-on-salt-spring-island.html",
