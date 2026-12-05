@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:44Z",
+ "updated": "2026-12-05T19:15Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -73,6 +73,42 @@
    "topic": "Jobs & benefits",
    "source": "ESDC / Service Canada",
    "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Build Canada Homes announces Builders for Griesbach’s Direct Build sites advancing housing delivery on public lands in Edmonton",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/build-canada-homes-announces-builders-for-griesbachs-direct-build-sites-advancing-housing-delivery-on-public-lands-in-edmonton.html",
+   "teaser": "Build Canada Homes (BCH) announced Hopewell Residential as the proponent for Stage 1 and Synergy Projects Ltd. as the proponents for Stage 29 for Build Canada Homes’s Direct Build sites at the Village at Griesbach, marking a milestone in efforts to increase housing supply and affordability in Edmonton.",
+   "published": "2026-12-04",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "title": "Improving access to treatments for drug-resistant infections in Canada",
+   "link": "https://www.canada.ca/en/health-canada/news/2026/12/improving-access-to-treatments-for-drug-resistant-infections-in-canada.html",
+   "teaser": "The Honourable Marjorie Michel, Minister of Health, announced the launch of the Antimicrobial Innovation Pilot, a first-of-its-kind initiative in Canada to help improve access to important antimicrobial drugs for medical treatments. These therapies must be used carefully to preserve their effectiveness and slow the development of antimicrobial resistance.",
+   "published": "2026-12-04",
+   "topic": "Health",
+   "source": "Health Canada",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "title": "Federal Government maintains Electric Vehicle Affordability Program incentive amounts in 2027",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/federal-government-maintains-electric-vehicle-affordability-program-incentive-amounts-in-2027.html",
+   "teaser": "The Electric Vehicle Affordability Program (EVAP) has made acquiring an electric vehicle in Canada significantly easier and more affordable. EVAP is expected to receive well over 100,000 claims this year, enabling Canadians to save on the upfront cost of an electric vehicle, supporting Canada’s transition to a more sustainable transportation future.",
+   "published": "2026-12-04",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "title": "Samuel De Champlain Bridge: Special Illumination for the National Day of Remembrance and Action on Violence Against Women",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/samuel-de-champlain-bridge-special-illumination-for-the-national-day-of-remembrance-and-action-on-violence-against-women.html",
+   "teaser": "On December 6, the Samuel De Champlain Bridge will be lit up in white and purple from sunset to 1:00 a.m. in recognition of the National Day of Remembrance and Action on Violence Against Women, as well as the anniversary of the École Polytechnique de Montréal massacre.",
+   "published": "2026-12-04",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-05"
   },
   {
    "title": "Government of Canada to make an announcement about strengthening access to oral health care in Saskatoon",
