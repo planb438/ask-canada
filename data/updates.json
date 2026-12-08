@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:31Z",
+ "updated": "2026-12-08T22:24Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,24 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Federal government and Government of Nunavut invest in powerplant replacement in Kugluktuk",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-and-government-of-nunavut-invest-in-powerplant-replacement-in-kugluktuk.html",
+   "teaser": "The Governments of Canada and Nunavut are investing in local energy infrastructure projects that will ensure more reliable electricity supply, boost economic growth, and improve the quality of life for those living and working in the North.",
+   "published": "2026-12-08",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "FCAC is renewing the National Financial Literacy Strategy to meet Canadians’ changing needs",
+   "link": "https://www.canada.ca/en/financial-consumer-agency/news/2026/12/fcac-is-renewing-the-national-financial-literacy-strategy-to-meet-canadians-changing-needs.html",
+   "teaser": "The Financial Consumer Agency of Canada (FCAC) is renewing the National Financial Literacy Strategy (National Strategy), bringing together organizations from across sectors to share their expertise and contribute to improving Canadians’ financial well-being.",
+   "published": "2026-12-08",
+   "topic": "Taxes & money",
+   "source": "FCAC",
+   "first_seen": "2026-12-08"
+  },
   {
    "title": "CBSA in Atlantic Canada: Delivering more results for Canada’s Border Plan in 2026",
    "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-atlantic-canada-delivering-results-for-canadas-border-plan-in-2026.html",
@@ -216,6 +234,15 @@
    "published": "2026-12-04",
    "topic": "Taxes & money",
    "source": "CRA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Improving access to treatments for drug-resistant infections in Canada",
+   "link": "https://www.canada.ca/en/public-health/news/2026/12/improving-access-to-treatments-for-drug-resistant-infections-in-canada.html",
+   "teaser": "The Honourable Marjorie Michel, Minister of Health, announced the launch of the Antimicrobial Innovation Pilot, a first-of-its-kind initiative in Canada to help improve access to important antimicrobial drugs for medical treatments. These therapies must be used carefully to preserve their effectiveness and slow the development of antimicrobial resistance.",
+   "published": "2026-12-04",
+   "topic": "Health",
+   "source": "Public Health Agency",
    "first_seen": "2026-12-08"
   },
   {
