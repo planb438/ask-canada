@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:16Z",
+ "updated": "2026-12-08T00:31Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,96 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "CBSA in Atlantic Canada: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-atlantic-canada-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA in Atlantic Canada: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "CBSA delivers more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-delivers-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA delivers more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "CBSA in Alberta: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-alberta-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA in Alberta: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "CBSA in the Canadian Arctic: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-the-canadian-arctic-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA in the Canadian Arctic: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "CBSA in British Columbia: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-british-columbia-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA in British Columbia: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "CBSA in Manitoba: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-manitoba-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA in Manitoba: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "CBSA in Ontario: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-ontario-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA in Ontario: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "The CBSA in Quebec: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/the-cbsa-in-quebec-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "The CBSA in Quebec: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "CBSA in Saskatchewan: Delivering more results for Canada’s Border Plan in 2026",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-saskatchewan-delivering-results-for-canadas-border-plan-in-2026.html",
+   "teaser": "CBSA in Saskatchewan: Delivering more results for Canada’s Border Plan in 2026",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Minister of Transport and Leader of the Government in the House of Commons marks International Civil Aviation Day",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/minister-of-transport-and-leader-of-the-government-in-the-house-of-commons-marks-international-civil-aviation-day.html",
+   "teaser": "The Minister of Transport and Leader of the Government in the House of Commons, the Honourable Steven MacKinnon, today issued the following statement to mark International Civil Aviation Day.",
+   "published": "2026-12-07",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-08"
+  },
   {
    "title": "Canada and New Brunswick invest in essential wastewater infrastructure to support more housing in Bois-Joli",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-essential-wastewater-infrastructure-to-support-more-housing-in-bois-joli.html",
@@ -118,6 +208,15 @@
    "topic": "Housing",
    "source": "Housing, Infrastructure and Communities",
    "first_seen": "2026-12-05"
+  },
+  {
+   "title": "Secretary Long launches multi-year strategy to transform CRA service with a suite of tax simplification measures for small businesses",
+   "link": "https://www.canada.ca/en/revenue-agency/news/2026/12/cra-announces-one-agency-perspective-to-improve-service-including-a-suite-of-initiatives-to-make-life-easier-for-small-businesses.html",
+   "teaser": "Today, the Canada Revenue Agency (CRA) announced Unlocking Potential: A One Agency Perspective for 2028–29, a multi-year strategy to improve service, strengthen the integrity of Canada’s tax and benefit system, and modernize how the CRA works.",
+   "published": "2026-12-04",
+   "topic": "Taxes & money",
+   "source": "CRA",
+   "first_seen": "2026-12-08"
   },
   {
    "title": "Government of Canada to make an announcement about strengthening access to oral health care in Saskatoon",
