@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:24Z",
+ "updated": "2026-12-10T01:31Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,24 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Minister Hajdu to make an announcement regarding Employment Insurance",
+   "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/minister-hajdu-to-make-an-announcement-regarding-employment-insurance.html",
+   "teaser": "Minister Hajdu to make an announcement regarding Employment Insurance",
+   "published": "2026-12-09",
+   "topic": "Jobs & benefits",
+   "source": "ESDC / Service Canada",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Minister Champagne to host provincial and territorial Finance Ministers in Ottawa, promote shared growth agenda",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-to-host-provincial-and-territorial-finance-ministers-in-ottawa-promote-shared-growth-agenda.html",
+   "teaser": "Ottawa, Ontario – The Honourable François-Philippe Champagne, Minister of Finance and National Revenue, will host a meeting with his provincial and territorial counterparts on December 10th.",
+   "published": "2026-12-09",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-10"
+  },
   {
    "title": "Federal government and Government of Nunavut invest in powerplant replacement in Kugluktuk",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-and-government-of-nunavut-invest-in-powerplant-replacement-in-kugluktuk.html",
