@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:31Z",
+ "updated": "2026-12-11T04:24Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,87 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Samuel De Champlain Bridge: Special illumination for International Human Rights Day",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/samuel-de-champlain-bridge-special-illumination-for-international-human-rights-day.html",
+   "teaser": "This evening, the Samuel De Champlain Bridge will be lit up in yellow and blue from sunset to 1:00 a.m. for International Human Rights Day.",
+   "published": "2026-12-10",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Housing and Infrastructure Announcement in St. John’s",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/housing-and-infrastructure-announcement-in-st-johns.html",
+   "teaser": "Members of the media are invited to a housing and infrastructure announcement with the Honourable Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, the Honourable Joanne Thompson, Minister of Fisheries, Tom Osborne, Parliamentary Secretary to the President of the Treasury Board and Member of Parliament for Cape Spear–Mount Pearl–Paradise, the Honourable Tony Wakeham, Premier of Newfoundland and Labrador, the Honourable Barry Petten, Minister of Transportation and Infrastructure and Minister of Municipal and Community Affairs, and the Honourable Chris Tibbs, Minister of Housing and Minister of Social Supports and Well-Being.",
+   "published": "2026-12-10",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Backgrounder : Federal government builds strong infrastructure across the Yukon",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder--federal-government-builds-strong-infrastructure-across-the-yukon.html",
+   "teaser": "The Government of Canada is providing $18.75 million through the Build Communities Strong Fund Community stream for 23 recipients across Yukon in 2026-2027. These funds provide communities with stable and flexible funding for their infrastructure priorities across a wide range of categories. The funding enables local governments to plan for their current and future needs, improve housing supply, and create connected communities.",
+   "published": "2026-12-10",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Investing in modern and reliable infrastructure for the Yukon",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/investing-in-modern-and-reliable-infrastructure-for-the-yukon.html",
+   "teaser": "The Government of Canada is delivering $18.75 million to the Yukon in 2026-27 to invest in modern and reliable infrastructure that builds stronger, more affordable communities. The Government of Yukon is administering the funding and working with municipalities, unincorporated communities and Yukon First Nations governments to support their infrastructure needs.",
+   "published": "2026-12-10",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Infrastructure Announcement in Halifax",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-halifax.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with the Honourable Sean Fraser, P.C., K.C., Member of Parliament for Central Nova, Minister of Justice and Attorney General of Canada and Minister responsible for the Atlantic Canada Opportunities Agency; Shannon Miedema, Member of Parliament for Halifax; and the Honourable Tim Halman, Nova Scotia Minister of Environment and Climate Change.",
+   "published": "2026-12-10",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Government of Canada announces Employment Insurance benefit for parents welcoming children through adoption or surrogacy",
+   "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/government-of-canada-announces-employment-insurance-benefit-for-parents-welcoming-children-through-adoption-or-surrogacy.html",
+   "teaser": "Welcoming a child through adoption or surrogacy is a life-changing moment for a family. The Government of Canada is making Employment Insurance (EI) more inclusive so that every family can stay financially secure through this change, no matter how their family comes together.",
+   "published": "2026-12-10",
+   "topic": "Jobs & benefits",
+   "source": "ESDC / Service Canada",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Travelling to Canada during the holidays? The CBSA gives tips to plan your trip",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/travelling-to-canada-during-the-holidays-the-cbsa-gives-tips-to-plan-your-trip.html",
+   "teaser": "Travelling to Canada during the holidays? The CBSA gives tips to plan your trip",
+   "published": "2026-12-10",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Canada Growth Fund invests $125 million to expand Indigenous ownership of Northern telecommunications infrastructure and improve connectivity across the North",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/canada-growth-fund-invests-125-million-to-expand-indigenous-ownership-of-northern-telecommunications-infrastructure-and-improve-connectivity-across.html",
+   "teaser": "Today, the Honourable Rebecca Chartrand, Minister of Northern and Arctic Affairs and Minister responsible for CanNor, on behalf of the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, today announced a $125 million investment through the Canada Growth Fund to support Sixty North Unity’s acquisition of a 15 per cent stake in Northwestel– -- the largest telecommunications provider in Canada’s North.",
+   "published": "2026-12-10",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Media event at Montreal-Trudeau Airport",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/media-event-at-montreal-trudeau-airport.html",
+   "teaser": "Media event at Montreal-Trudeau Airport",
+   "published": "2026-12-10",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-11"
+  },
   {
    "title": "Minister Hajdu to make an announcement regarding Employment Insurance",
    "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/minister-hajdu-to-make-an-announcement-regarding-employment-insurance.html",
