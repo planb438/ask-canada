@@ -1,2 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ask-canada.ca/</loc></url><url><loc>https://ask-canada.ca/civic.html</loc><changefreq>daily</changefreq></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ask-canada.ca/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://ask-canada.ca/civic.html</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/immigration-citizenship/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/jobs-benefits/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/taxes-money/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/housing/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/health/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/travel-borders/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://ask-canada.ca/topics/safety/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
+</urlset>
