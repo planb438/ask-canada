@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:24Z",
+ "updated": "2026-12-12T04:12Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,60 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Canada and Nova Scotia commit more than $1 Billion to strengthen communities and build for the future",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-nova-scotia-commit-more-than-1-billion-to-strengthen-communities-and-build-for-the-future.html",
+   "teaser": "More homes, better access to health care and stronger communities start with modern infrastructure. From essential services to places to learn, building the foundations for growth helps create more opportunities for Nova Scotians to live, work and build their futures close to home.",
+   "published": "2026-12-11",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Opening Remarks to the FinCoNet 2026 International Seminar by Frank Lofranco - FCAC Deputy Commissioner and FinCoNet Chair",
+   "link": "https://www.canada.ca/en/financial-consumer-agency/news/2026/12/opening-remarks-to-the-finconet-2026-international-seminar-by-frank-lofranco---fcac-deputy-commissioner-and-finconet-chair.html",
+   "teaser": "Opening Remarks to the FinCoNet 2026 International Seminar by Frank Lofranco - FCAC Deputy Commissioner and FinCoNet Chair",
+   "published": "2026-12-11",
+   "topic": "Taxes & money",
+   "source": "FCAC",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Government of Canada to announce funding for mental health projects",
+   "link": "https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-to-announce-funding-for-mental-health-projects.html",
+   "teaser": "Maggie Chi, Parliamentary Secretary to the Minister of Health, on behalf of the Honourable Marjorie Michel, Minister of Health, will announce an investment to support positive mental health among children and youth.",
+   "published": "2026-12-11",
+   "topic": "Health",
+   "source": "Public Health Agency",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Ministers Fraser and Anandasangaree to co-host Federal-Provincial-Territorial Meeting of Ministers Responsible for Justice and Public Safety",
+   "link": "https://www.canada.ca/en/public-safety-canada/news/2026/12/ministers-fraser-and-anandasangaree-to-co-host-federal-provincial-territorial-meeting-of-ministers-responsible-for-justice-and-public-safety.html",
+   "teaser": "The Honourable Sean Fraser, Minister of Justice and Attorney General of Canada and Minister responsible for the Atlantic Canada Opportunities Agency, and the Honourable Gary Anandasangaree, Minister of Public Safety, are co-hosting the Federal-Provincial-Territorial (FPT) Ministers Responsible for Justice and Public Safety Meeting, along with Michael Kerzner, Solicitor General of Ontario, and Doug Downey, Attorney General of Ontario.",
+   "published": "2026-12-11",
+   "topic": "Safety",
+   "source": "Public Safety Canada",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Infrastructure Announcement in Bathurst",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-bathurst.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Serge Cormier, Member of Parliament for Acadie—Bathurst, the Honourable Jean-Claude D’Amours, Minister of Post-Secondary Education and Training, and Pierre Zundel, President and CEO of Collège communautaire du Nouveau-Brunswick (CCNB).",
+   "published": "2026-12-11",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Minister of Finance brings provincial and territorial counterparts together to advance Canada's ambitious growth and innovation agenda",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/minister-of-finance-brings-provincial-and-territorial-counterparts-together-to-advance-canadas-ambitious-growth-and-innovation-agenda.html",
+   "teaser": "Yesterday, the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, hosted provincial and territorial Finance Ministers in Ottawa to advance shared priorities for strengthening Canada’s economy, attracting investment and addressing common challenges in health care and financial crime.",
+   "published": "2026-12-11",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-12"
+  },
   {
    "title": "Samuel De Champlain Bridge: Special illumination for International Human Rights Day",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/samuel-de-champlain-bridge-special-illumination-for-international-human-rights-day.html",
