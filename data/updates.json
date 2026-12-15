@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:29Z",
+ "updated": "2026-12-15T08:40Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,141 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Backgrounder: The Government of Canada announces a new appointment to the Board of Directors of The Jacques Cartier and Champlain Bridges Incorporated",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-the-government-of-canada-announces-a-new-appointment-to-the-board-of-directors-of-the-jacques-cartier-and-champlain-bridges-incorporated.html",
+   "teaser": "Luc Tremblay has been appointed to the Board of Directors of The Jacques Cartier and Champlain Bridges Incorporated (JCCBI).",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "The Government of Canada announces a new appointment to the Board of Directors of The Jacques Cartier and Champlain Bridges Incorporated",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-government-of-canada-announces-a-new-appointment-to-the-board-of-directors-of-the-jacques-cartier-and-champlain-bridges-incorporated.html",
+   "teaser": "Today, the Honourable Gregor Robertson, Minister of Housing and Infrastructure, announced the appointment of Luc Tremblay to the Board of Directors of The Jacques Cartier and Champlain Bridges Incorporated (JCCBI).",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Government of Canada to announce federal measures to strengthen Canada’s cyber security resilience",
+   "link": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-to-announce-federal-measures-to-strengthen-canadas-cyber-security-resilience.html",
+   "teaser": "Members of the media are invited to join the Honourable Gary Anandasangaree, Minister of Public Safety, the Honourable David J. McGuinty, Minister of National Defence, the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, and the Honourable Eleanor Olszewski, Minister of Emergency Management and Community Resilience and Minister responsible for Prairies Economic Development Canada, for an announcement regarding Canada’s cyber defences, following the Prime Minister’s speech to Parliament on December 9th.",
+   "published": "2026-12-14",
+   "topic": "Safety",
+   "source": "Public Safety Canada",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Infrastructure Announcement in Oro-Medonte",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-oro-medonte.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Jennifer McKelvie, Parliamentary Secretary for Housing, Infrastructure and Communities and Member of Parliament for Ajax, and His Worship Randy Greenlaw, Mayor of the Township of Oro-Medonte.",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Government of Canada supports positive mental among children and youth",
+   "link": "https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-supports-positive-mental-among-children-and-youth.html",
+   "teaser": "Through Phase 3 of the MHP-IF, the Government of Canada is providing $14.8 million to support 10 community-based projects and a Knowledge Development and Exchange Hub. This funding will help sustain and expand promising interventions that were tested and evaluated through the first two phases of the program.",
+   "published": "2026-12-14",
+   "topic": "Health",
+   "source": "Public Health Agency",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Government of Canada strengthens mental health supports for young Canadians",
+   "link": "https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-strengthens-mental-health-supports-for-young-canadians.html",
+   "teaser": "Today, the Government of Canada announced over $14 million over 3 years for 11 projects across Canada through the third and final phase of the Mental Health Promotion Innovation Fund (MHP-IF).",
+   "published": "2026-12-14",
+   "topic": "Health",
+   "source": "Public Health Agency",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Strengthening the Integrity of Checked Baggage Security in Canada",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/strengthening-the-integrity-of-checked-baggage-security-in-canada.html",
+   "teaser": "The Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, and the Honourable Gary Anandasangaree, Minister of Public Safety, issued the following statement today on strengthening the integrity of checked baggage security in Canada’s aviation industry.",
+   "published": "2026-12-14",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Joint Commitment - Strengthening the Integrity of Checked Baggage Security in Canada",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/joint-commitment---strengthening-the-integrity-of-checked-baggage-security-in-canada.html",
+   "teaser": "Canada’s aviation ecosystem is safe and secure, supported by strong security measures, established safeguards and the ongoing commitment of government and industry partners. Protecting the integrity of this system is a shared responsibility and a collective priority.",
+   "published": "2026-12-14",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Infrastructure Announcement in Victoria",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-victoria.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Will Greaves, Member of Parliament for Victoria and Marianne Alto, Mayor of the City of Victoria.",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Homelessness and Housing Announcement in Charlottetown",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/homelessness-and-housing-announcement-in-charlottetown.html",
+   "teaser": "Members of the media are invited to a Homelessness and Housing announcement with the Honourable Heath MacDonald, Minister of Agriculture and Agri-Food and Member of Parliament for Malpeque, Sean Casey, Member of Parliament for Charlottetown, and the Honourable Kent Dollar, Minister of Housing and Communities.",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "CBSA investigation into immigration fraud leads to prison sentence for Alberta resident",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-investigation-into-immigration-fraud-leads-to-prison-sentence-for-alberta-resident.html",
+   "teaser": "An Alberta resident has been sentenced to one year in prison and two years probation following a CBSA investigation into refugee sponsorship fraud.",
+   "published": "2026-12-14",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Governments of Canada and New Brunswick announce historic $250 million investment in post-secondary education in Bathurst",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/governments-of-canada-and-new-brunswick-announce-historic-250-million-investment-in-post-secondary-education-in-bathurst.html",
+   "teaser": "Building a strong Canada starts with investing in the modern and reliable infrastructure that communities need to grow, prosper, and remain resilient for generations to come.",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Housing Announcement in Toronto",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/housing-announcement-in-toronto.html",
+   "teaser": "Members of the media are invited to a housing announcement with the Honourable Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, James Maloney, Member of Parliament for Etobicoke—Lakeshore, Ana Bailão, Chief Executive Officer of Build Canada Homes, and Graeme Hussey, President of Nesting Ground.",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Canada and Newfoundland and Labrador commit $884 million to build more than 600 homes and essential infrastructure",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-newfoundland-and-labrador-commit-884-million-to-build-more-than-600-homes-and-essential-infrastructure.html",
+   "teaser": "Building a strong Canada starts with investing in the homes and infrastructure that people and communities rely on every day.",
+   "published": "2026-12-14",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Government of Canada to Announce Major Investment at the Port of Québec through the Trade Diversification Corridors Fund",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/government-of-canada-to-announce-major-investment-at-the-port-of-quebec-through-the-trade-diversification-corridors-fund.html",
+   "teaser": "Québec City, Quebec – The Minister of Transport and Leader of the Government in the House of Commons, the Honourable Steven MacKinnon, will announce an investment at the Port of Québec aimed at building and improving trade infrastructure that connects Canada.",
+   "published": "2026-12-14",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-15"
+  },
   {
    "title": "Canada and Nova Scotia commit more than $1 Billion to strengthen communities and build for the future",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-nova-scotia-commit-more-than-1-billion-to-strengthen-communities-and-build-for-the-future.html",
