@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:18Z",
+ "updated": "2026-12-17T17:13Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,87 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "CBSA officers seize more than 18 kg of ketamine at Vancouver International Airport",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-officers-seize-more-than-18-kg-of-ketamine-at-vancouver-international-airport.html",
+   "teaser": "CBSA officers at Vancouver International Airport arrested a foreign national for drug smuggling after seizing over 18 kg of suspected ketamine in their luggage.",
+   "published": "2026-12-17",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Government of Canada provides nearly $2 billion in funding to extend affordable early learning and child care across Alberta for one year",
+   "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/government-of-canada-provides-nearly-2-billion-in-funding-to-extend-affordable-early-learning-and-child-care-across-alberta-for-one-year.html",
+   "teaser": "Affordable child care is essential to Canada’s economy. Every child deserves a great start in life, and every parent deserves the peace of mind that comes from knowing their child is cared for in a safe and inclusive environment.",
+   "published": "2026-12-17",
+   "topic": "Jobs & benefits",
+   "source": "ESDC / Service Canada",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "The federal government is investing in the redevelopment of Chic Resto Pop in Montreal",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/the-federal-government-is-investing-in-the-redevelopment-of-chic-resto-pop-in-montreal.html",
+   "teaser": "Chic Resto Pop will be renovated, which will allow it to reduce its environmental footprint thanks to an investment of more than $2.3 million from the federal government under the Green and Inclusive Community Buildings Program (GICB).",
+   "published": "2026-12-17",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Infrastructure Announcement in Montreal",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-montreal.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with the Honourable Marc Miller, Minister of Canadian Identity and Culture, Minister responsible for Official Languages and Member of Parliament for Ville-Marie—Le Sud-Ouest—Île-des-Soeurs, the Honourable Anna Gainey, Secretary of State of Children and Youth and Member of Parliament for Notre-Dame-de-Grâce—Westmount, James Maloney, Caucus Chair and Member of Parliament for Etobicoke—Lakeshore, as well as Fergus Keyes and Scott Phelan, president and vice president, respectively, of the Montreal Irish Monument Foundation.",
+   "published": "2026-12-17",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Canada and Hamilton open a new chapter with library renovation investment",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-hamilton-open-a-new-chapter-with-library-renovation-investment.html",
+   "teaser": "John-Paul Danko, Member of Parliament for Hamilton West—Ancaster—Dundas, announced a federal investment of more than $2 million in the Mount Hope Library and Community Centre renovation through the Direct Delivery stream of the Build Communities Strong Fund.",
+   "published": "2026-12-17",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Infrastructure Announcement in Conception Bay South",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-conception-bay-south.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Paul Connors, Member of Parliament for Avalon, the Honourable Barry Petten, Minister of Transportation and Infrastructure and Minister of Municipal and Community Affairs, and His Worship Darrin Bent, Mayor of Conception Bay South.",
+   "published": "2026-12-17",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Federal government invests in a new energy-efficient roof for the Rozynski Art",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-a-new-energy-efficient-roof-for-the-rozynski-art.html",
+   "teaser": "The Rozynski Art Centre is getting a new roof that will enable it to achieve significant energy savings thanks to a $156,200 investment from the federal government under the Green and Inclusive Community Buildings Program (GICB).",
+   "published": "2026-12-17",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Minister MacKinnon to announce investments to strengthen Canada's transportation network",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/minister-mackinnon-to-announce-investments-to-strengthen-canadas-transportation-network.html",
+   "teaser": "The Minister of Transport and Leader of the Government in the House of Commons, the Honourable Steven MacKinnon, will announce investments to strengthen Canada's transportation network. The Honourable Jamie Moses, Manitoba Minister of Business, Mining, Trade and Job Creation, will also be in attendance.",
+   "published": "2026-12-17",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Transport Canada approves Marine Atlantic to continue operation of the MV Leif Ericson during the peak 2027 season to meet growing passenger demand for ferry services",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/transport-canada-approves-marine-atlantic-to-continue-operation-of-the-mv-leif-ericson-during-the-peak-2027-season-to-meet-growing-demand-for-ferry.html",
+   "teaser": "Reliable ferry service is vital to Newfoundland and Labrador's economy. It supports tourism, enables businesses to move goods and connect with markets, and provides residents with a link to services, family, and opportunities elsewhere in Canada. Marine Atlantic Inc. operates Canada’s only constitutionally mandated ferry service, providing a vital transportation link between Newfoundland and mainland Canada.",
+   "published": "2026-12-17",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-17"
+  },
   {
    "title": "Infrastructure Announcement in Surrey",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-surrey.html",
@@ -109,6 +190,60 @@
    "topic": "Housing",
    "source": "Housing, Infrastructure and Communities",
    "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Second piece of legislation passes to implement Budget 2025: Canada Strong",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/second-piece-of-legislation-passes-to-implement-budget-2025-canada-strong.html",
+   "teaser": "Today, Bill C-31, Budget 2025 Implementation Act, No. 2, received Royal Assent, marking another important milestone in delivering the government's plan to build Canada Strong.",
+   "published": "2026-12-16",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Legislation passes to ease grocery costs, support homeownership, and encourage homebuilding",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
+   "teaser": "Today, Bill C-42, the Grocery and Housing Affordability Act, received Royal Assent. The Act delivers two key measures from Budget 2026 to provide Canadians with more relief from rising grocery and other everyday costs, protect access to homeownership, and encourage new investment in housing construction.",
+   "published": "2026-12-16",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Lawful access legislation to keep Canadians safe receives Royal Assent",
+   "link": "https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html",
+   "teaser": "As technology evolves, so too must the tools available to protect Canadians. Law enforcement and the Canadian Security Intelligence Service (CSIS) need to be able to keep pace with increasingly complex criminal, cyber security, and national security threats, while respecting Canadians’ privacy and Charter rights.",
+   "published": "2026-12-16",
+   "topic": "Safety",
+   "source": "Public Safety Canada",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Canada invests more than $88.2 million for rental homes in Abbotsford and Nelson",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-invests-more-than-882-million-for-rental-homes-in-abbotsford-and-nelson.html",
+   "teaser": "Today, the federal government, announced more than $88.2 million in funding in low-cost repayable loans through the Apartment Construction Loan Program, and  joint funding through the Canada-BC Bilateral Agreement, to help build 311 secure, rental homes in Abbotsford and Nelson, BC.",
+   "published": "2026-12-16",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Canada launches consultation to strengthen Canada's trade remedy system",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/canada-launches-consultation-to-strengthen-canadas-trade-remedy-system.html",
+   "teaser": "In a rapidly changing global economy, Canada is focused on what we can control: building our strength at home, protecting Canadian workers and industries, and ensuring our businesses can compete on a level playing field. As global trade evolves, a strong and effective trade remedy system is essential to protect Canadian producers from unfair trade and build a more resilient and competitive Canadian economy.",
+   "published": "2026-12-16",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Canada’s Trade Remedy System",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/canadas-trade-remedy-system.html",
+   "teaser": "Canada maintains a trade remedy system that provides recourse for Canadian producers facing injury or the threat of injury by unfairly traded imports. Under this system, Canadian producers can request that anti-dumping or countervailing duties be applied on dumped or subsidized goods sold in the Canadian market.",
+   "published": "2026-12-16",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-17"
   },
   {
    "title": "Government of Canada announces appointments to the Canadian International Trade Tribunal and the Royal Canadian Mint",
