@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:09Z",
+ "updated": "2026-12-21T20:15Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,60 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Improving active transportation and rural transit in Manitoba",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/improving-active-transportation-and-rural-transit-in-manitoba.html",
+   "teaser": "Communities across Manitoba will benefit from expanded rural transit options and safer active transportation infrastructure through four projects supported by a combined federal investment of over $5 million through the Active Transportation Fund (ATF) and the Rural Transit Solutions Fund (RTSF).",
+   "published": "2026-12-21",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Low Ratio Mortgage Insurance Rule Changes",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/low-ratio-mortgage-insurance-rule-changes.html",
+   "teaser": "In Budget 2026, the government proposed to amend mortgage insurance rules to raise the home price value for low ratio mortgage insurance from $1 million to $1.5 million and permit 30-year amortizations for these insured mortgages, provided that at least one borrower is a first-time home buyer or the home is newly built.",
+   "published": "2026-12-21",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Government of Canada moves forward with measures to give Canadian homebuyers more mortgage options",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-moves-forward-with-measures-to-give-canadian-homebuyers-more-mortgage-options.html",
+   "teaser": "The Government of Canada is taking another step to make homeownership more affordable and accessible for Canadians. Today, the government confirmed changes to mortgage insurance rules announced in Budget 2026 that will give first-time homebuyers and Canadians buying newly built homes more choice when shopping for a mortgage.",
+   "published": "2026-12-21",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Minister Champagne welcomes IMF recognition of Canada's economic resilience and investment agenda",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-welcomes-imf-recognition-of-canadas-economic-resilience-and-investment-agenda.html",
+   "teaser": "Today, the Honourable François-Philippe Champagne, Minister of Finance and National Revenue, welcomed the International Monetary Fund (IMF)’s Concluding Statement of its 2026 Article IV Mission, which highlights Canada's continued economic resilience, strong fiscal position and positive growth outlook, while recognizing the ambitious investment and growth agenda set out in Budget 2026.",
+   "published": "2026-12-21",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Government of Canada invests in hate-crime training for Atlantic region police services",
+   "link": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-invests-in-hate-crime-training-for-atlantic-region-police-services.html",
+   "teaser": "Today, the Honourable Lena Metlege Diab, Minister of Immigration, Refugees and Citizenship of Canada, announced $708,000 in funding for the Halifax Regional Police (HRP) to support police services in Atlantic Canada to identify, investigate, and respond to hate-motivated crimes.",
+   "published": "2026-12-21",
+   "topic": "Safety",
+   "source": "Public Safety Canada",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Now accepting project funding applications under the Zero Emission Transit Fund",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/now-accepting-project-funding-applications-under-the-zero-emission-transit-fund.html",
+   "teaser": "Today, the Honourable Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, announced the launch of up to $1 billion in funding for transit operators under the Canada Public Transit Fund’s (CPTF) Zero Emission Transit Fund (ZETF). The application period for project submissions is now open and funding is currently available under ZETF’s two streams for both Planning and Capital Projects.",
+   "published": "2026-12-21",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-21"
+  },
   {
    "title": "Government of Canada launches first national strategy to prevent and eliminate tuberculosis",
    "link": "https://www.canada.ca/en/public-health/news/2026/12/government-of-canada-launches-first-national-strategy-to-prevent-and-eliminate-tuberculosis.html",
