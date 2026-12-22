@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:15Z",
+ "updated": "2026-12-22T17:58Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,15 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Government consults Canadians on Budget 2026 tax measures",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/government-consults-canadians-on-budget-2026-tax-measures.html",
+   "teaser": "Government consults Canadians on Budget 2026 tax measures",
+   "published": "2026-12-22",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-22"
+  },
   {
    "title": "Improving active transportation and rural transit in Manitoba",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/improving-active-transportation-and-rural-transit-in-manitoba.html",
@@ -64,6 +73,24 @@
    "topic": "Housing",
    "source": "Housing, Infrastructure and Communities",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Backgrounder: Canada invests in community infrastructure",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-canada-invests-in-community-infrastructure.html",
+   "teaser": "The federal government is investing $69,102,979 through the Disaster Mitigation and Adaption Fund (DMAF), the Natural Infrastructure Fund (NIF), the Rural Transit Solutions Fund (RTSF), the Active Transportation Fund (ATF) and the Green Infrastructure Stream (GIS) of the Investing in Canada Infrastructure Program (ICIP), to support 12 infrastructure projects across Saskatchewan.",
+   "published": "2026-12-21",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Canada invests in community infrastructure",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-invests-in-community-infrastructure.html",
+   "teaser": "An increasingly evolving world is pushing Canada to forge its own destiny by building for the future. The Government of Canada is taking ambitious actions that align core values to invest in our communities, our culture, and our sovereignty.",
+   "published": "2026-12-21",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-22"
   },
   {
    "title": "Government of Canada launches first national strategy to prevent and eliminate tuberculosis",
@@ -3582,33 +3609,6 @@
    "published": "2026-10-15",
    "topic": "Safety",
    "source": "Public Safety Canada",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Government of Canada invests in Youth Gang Prevention in Manitoba and Alberta",
-   "link": "https://www.canada.ca/en/public-safety-canada/news/2026/10/government-of-canada-invests-in-youth-gang-prevention-in-manitoba-and-alberta.html",
-   "teaser": "Today, the Honourable Gary Anandasangaree, Minister of Public Safety, announced $1.6 million in federal funding to the Joy Smith Foundation through the Youth Gang Prevention Fund (YGPF) to support a project that will help prevent violence, gang involvement and criminal activity among at-risk and incarcerated youth aged 12 to 30 in Manitoba and Alberta.",
-   "published": "2026-10-15",
-   "topic": "Safety",
-   "source": "Public Safety Canada",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Government of Canada invests in stronger air connectivity in Norman Wells and Fort Simpson",
-   "link": "https://www.canada.ca/en/transport-canada/news/2026/10/government-of-canada-invests-in-stronger-air-connectivity-in-norman-wells-and-fort-simpson.html",
-   "teaser": "Canadians, travellers, tourists and businesses count every day on local and regional airports. These vital hubs help move people and goods, strengthen supply chains, and link communities across our vast country from coast to coast to coast.",
-   "published": "2026-10-15",
-   "topic": "Travel & borders",
-   "source": "Transport Canada",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Minister Hajdu to highlight workforce investments and new measures to help Canadians lower energy costs and reduce emissions",
-   "link": "https://www.canada.ca/en/employment-social-development/news/2026/10/minister-hajdu-to-highlight-workforce-investments-and-new-measures-to-help-canadians-lower-energy-costs-and-reduce-emissions.html",
-   "teaser": "The Honourable Patty Hajdu, Minister of Jobs and Families and Minister responsible for the Federal Economic Development Agency for Northern Ontario, will be in Thunder Bay to highlight workforce investments addressing critical skilled labour shortages as well as new measures to help people in Canada lower energy costs, reduce emissions and increase energy efficiency.",
-   "published": "2026-10-15",
-   "topic": "Jobs & benefits",
-   "source": "ESDC / Service Canada",
    "first_seen": "2026-11-24"
   }
  ]
