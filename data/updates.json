@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:58Z",
+ "updated": "2026-12-23T17:54Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -12,6 +12,15 @@
  ],
  "items": [
   {
+   "title": "CBSA in Halifax seizes 590 kg of cannabis destined for the UK",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-halifax-seizes-590-kg-of-cannabis-destined-for-the-uk.html",
+   "teaser": "CBSA in Halifax seizes 590 kg of cannabis destined for the UK",
+   "published": "2026-12-23",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Government consults Canadians on Budget 2026 tax measures",
    "link": "https://www.canada.ca/en/department-finance/news/2026/12/government-consults-canadians-on-budget-2026-tax-measures.html",
    "teaser": "Government consults Canadians on Budget 2026 tax measures",
@@ -19,6 +28,15 @@
    "topic": "Taxes & money",
    "source": "Finance Canada",
    "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Government Announces the 2027 Automobile Deduction Limits and Expense Benefit Rates for Businesses",
+   "link": "https://www.canada.ca/en/department-finance/news/2026/12/government-announces-the-2027-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+   "teaser": "Today, the Department of Finance Canada announced the automobile income tax deduction limits and expense benefit rates that will apply in 2027.",
+   "published": "2026-12-22",
+   "topic": "Taxes & money",
+   "source": "Finance Canada",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Improving active transportation and rural transit in Manitoba",
@@ -3591,24 +3609,6 @@
    "published": "2026-10-15",
    "topic": "Health",
    "source": "Health Canada",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Canada and Ontario Making Homes More Affordable in St. Thomas",
-   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/10/canada-and-ontario-making-homes-more-affordable-in-st-thomas.html",
-   "teaser": "Today, the Governments of Canada and Ontario announced that the City of St. Thomas is receiving up to $19.6 million through the Development Charge Reduction Program (DCRP) in recognition of its commitment to reduce development charges by 30 per cent for single-detached homes and multi-unit housing, and 50 per cent for remaining unit types from March 30, 2026 to March 31, 2029.",
-   "published": "2026-10-15",
-   "topic": "Housing",
-   "source": "Housing, Infrastructure and Communities",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Governments of Canada and Manitoba to announce funding for Indigenous police services and community safety in Manitoba",
-   "link": "https://www.canada.ca/en/public-safety-canada/news/2026/10/governments-of-canada-and-manitoba-to-announce-funding-for-indigenous-police-services-and-community-safety-in-manitoba.html",
-   "teaser": "Members of the media are invited to join the Honourable Gary Anandasangaree, Minister of Public Safety, along with the Honourable Matt Wiebe, Minister of Justice and Attorney General of Manitoba, for an announcement to strengthen community safety and policing in Indigenous communities in Manitoba.",
-   "published": "2026-10-15",
-   "topic": "Safety",
-   "source": "Public Safety Canada",
    "first_seen": "2026-11-24"
   }
  ]
