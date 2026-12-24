@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:54Z",
+ "updated": "2026-12-24T17:45Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -12,6 +12,15 @@
  ],
  "items": [
   {
+   "title": "Minister of Transport makes a special delivery to the North Pole",
+   "link": "https://www.canada.ca/en/transport-canada/news/2026/12/minister-of-transport-makes-a-special-delivery-to-the-north-pole.html",
+   "teaser": "Earlier this week, Transport Canada officials, with support from several partners, conducted their annual inspection of Santa’s sleigh and reindeer confirming they were airworthy and ready for their Christmas Eve journey. At the same time, NAV CANADA began preparing the airspace and coordinating flight plans from the North Pole to ensure Santa would have safe, and efficient passage on Christmas Eve.",
+   "published": "2026-12-24",
+   "topic": "Travel & borders",
+   "source": "Transport Canada",
+   "first_seen": "2026-12-24"
+  },
+  {
    "title": "CBSA in Halifax seizes 590 kg of cannabis destined for the UK",
    "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-in-halifax-seizes-590-kg-of-cannabis-destined-for-the-uk.html",
    "teaser": "CBSA in Halifax seizes 590 kg of cannabis destined for the UK",
@@ -19,6 +28,15 @@
    "topic": "Travel & borders",
    "source": "CBSA",
    "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Federal government invests in transit services for the Town of Hinton",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-transit-services-for-the-town-of-hinton.html",
+   "teaser": "New buses will support stronger transit in Hinton after an investment of $999,905 from the federal government.",
+   "published": "2026-12-23",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-24"
   },
   {
    "title": "Government consults Canadians on Budget 2026 tax measures",
@@ -3591,24 +3609,6 @@
    "published": "2026-10-15",
    "topic": "Safety",
    "source": "Public Safety Canada",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Safe and effective health products for Canadians: New authorizations between July and September 2026",
-   "link": "https://www.canada.ca/en/health-canada/news/2026/10/safe-and-effective-health-products-for-canadians-new-authorizations-between-july-and-september-2026.html",
-   "teaser": "Canadians expect timely access to safe and effective drugs and medical devices. Health Canada is providing a quarterly update on the steps the department is taking to make its regulatory processes more modern and efficient, while maintaining high standards for safety, efficacy, and quality.",
-   "published": "2026-10-15",
-   "topic": "Health",
-   "source": "Health Canada",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Drugs and medical devices authorized, July 1 to September 30, 2026",
-   "link": "https://www.canada.ca/en/health-canada/news/2026/10/drugs-and-medical-devices-authorized-july-1-to-september-30-2026.html",
-   "teaser": "From July 1 to September 30, 2026, Health Canada approved 16 new drug submissions (14 pharmaceuticals, 2 biologics) and 540 new medical devices, including 27 Class IV medical devices, which present the greatest potential risk. During this period, Health Canada also approved 30 generic drugs and 3 biosimilar drugs.",
-   "published": "2026-10-15",
-   "topic": "Health",
-   "source": "Health Canada",
    "first_seen": "2026-11-24"
   }
  ]
