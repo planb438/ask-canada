@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:30Z",
+ "updated": "2026-12-29T18:50Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,24 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "New appointees to Build Canada Homes Board of Directors",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html",
+   "teaser": "Today, Minister Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, announced the appointments of seven individuals to the inaugural Board of Directors of Build Canada Homes.",
+   "published": "2026-12-29",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Backgrounder: New appointees to Build Canada Homes Board of Directors",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-new-appointees-to-build-canada-homes-board-of-directors.html",
+   "teaser": "The Honourable Janet Austin served as the 30th Lieutenant Governor of British Columbia from 2018 to 2025 where her areas of focus included reconciliation, pluralism, inclusion, and participation in civil society.",
+   "published": "2026-12-29",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2026-12-29"
+  },
   {
    "title": "Minister of Transport makes a special delivery to the North Pole",
    "link": "https://www.canada.ca/en/transport-canada/news/2026/12/minister-of-transport-makes-a-special-delivery-to-the-north-pole.html",
@@ -3591,24 +3609,6 @@
    "published": "2026-10-15",
    "topic": "Housing",
    "source": "Housing, Infrastructure and Communities",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Infrastructure Announcement in Orillia",
-   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/10/infrastructure-announcement-in-orillia.html",
-   "teaser": "Members of the media are invited to an infrastructure announcement with Jennifer McKelvie, Parliamentary Secretary to the Minister of Housing and Infrastructure and Member of Parliament for Ajax, the Honourable Graydon Smith, Associate Minister of Municipal Affairs and Housing and His Worship Don McIsaac, Mayor of Orillia.",
-   "published": "2026-10-15",
-   "topic": "Housing",
-   "source": "Housing, Infrastructure and Communities",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Government of Canada provides an update the 2026 wildfire season – October update",
-   "link": "https://www.canada.ca/en/public-safety-canada/news/2026/10/government-of-canada-provides-an-update-the-2026-wildfire-season--october-update.html",
-   "teaser": "Wildfire seasons are now longer, more complex and more challenging than in the past, and 2026 was no exception. After a slower than average start to the season, wildfire activity, driven by periods of prolonged heat, drought and low humidity, became significant in several regions across the country. Northwestern Ontario and Southern British Columbia were particularly affected, experiencing sustained wildfire activity that threatened communities and critical infrastructure. Wildfire activity was also extremely intense in the Northwest Territories, which accounted for over one third of the total area burned in Canada in 2026.",
-   "published": "2026-10-15",
-   "topic": "Safety",
-   "source": "Public Safety Canada",
    "first_seen": "2026-11-24"
   }
  ]
