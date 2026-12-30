@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:50Z",
+ "updated": "2026-12-30T23:15Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,15 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "CBSA seizes 82 kg of cocaine from traveller at Gordie Howe International Bridge",
+   "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-seizes-82-kg-of-cocaine-from-traveller-at-gordie-howe-international-bridge.html",
+   "teaser": "Canada Border Services Agency (CBSA) officers at the Gordie Howe International Bridge port of entry seized 82 kg of suspected cocaine from a traveller arriving from the United States.",
+   "published": "2026-12-30",
+   "topic": "Travel & borders",
+   "source": "CBSA",
+   "first_seen": "2026-12-30"
+  },
   {
    "title": "New appointees to Build Canada Homes Board of Directors",
    "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html",
@@ -3600,15 +3609,6 @@
    "published": "2026-10-15",
    "topic": "Immigration & citizenship",
    "source": "IRCC",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Infrastructure Announcement in Saskatoon",
-   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/10/infrastructure-announcement-in-saskatoon.html",
-   "teaser": "Members of the media are invited to join an important announcement regarding community infrastructure across Saskatchewan with the Honourable Gregor Robertson, Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada, the Honourable Jeremy Cockrill, Saskatchewan’s Minister of Health, the Honourable Eric Schmalz, Saskatchewan’s Minister of Government Relations, and Her Worship Cynthia Block, Mayor of Saskatoon.",
-   "published": "2026-10-15",
-   "topic": "Housing",
-   "source": "Housing, Infrastructure and Communities",
    "first_seen": "2026-11-24"
   }
  ]
