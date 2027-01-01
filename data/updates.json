@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:46Z",
+ "updated": "2027-01-01T18:52Z",
  "source": "Government of Canada news (canada.ca)",
  "topics": [
   "Health",
@@ -11,6 +11,24 @@
   "Travel & borders"
  ],
  "items": [
+  {
+   "title": "Celebrating the 80th Anniversary of the Canadian Citizenship Act",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/12/celebrating-the-80th-anniversary-of-the-canadian-citizenship-act.html",
+   "teaser": "Canada made history by becoming the first Commonwealth country to establish its own citizenship. Eighty years later, Canadian citizenship remains a powerful symbol of belonging and common purpose. It brings together people from many backgrounds through our shared values of freedom, equality, inclusion and opportunity.",
+   "published": "2027-01-01",
+   "topic": "Immigration & citizenship",
+   "source": "IRCC",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Infrastructure Announcement in Sarnia",
+   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-sarnia.html",
+   "teaser": "Members of the media are invited to an infrastructure announcement with Marilyn Gladu, Member of Parliament for Sarnia—Lambton—Bkejwanong, Her Worship Carrie McEachran, Mayor of the City of Sarnia, and His Worship Kevin Marriott, Warden of Lambton County.",
+   "published": "2026-12-31",
+   "topic": "Housing",
+   "source": "Housing, Infrastructure and Communities",
+   "first_seen": "2027-01-01"
+  },
   {
    "title": "CBSA seizes 82 kg of cocaine from traveller at Gordie Howe International Bridge",
    "link": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-seizes-82-kg-of-cocaine-from-traveller-at-gordie-howe-international-bridge.html",
@@ -3591,24 +3609,6 @@
    "published": "2026-10-16",
    "topic": "Jobs & benefits",
    "source": "ESDC / Service Canada",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Infrastructure Announcement in Guelph",
-   "link": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/10/infrastructure-announcement-in-guelph.html",
-   "teaser": "Members of the media are invited to an infrastructure announcement with Dominique O’Rourke, Member of Parliament for Guelph, the Honourable Rob Flack, Minister of Municipal Affairs and Housing, and His Worship Cam Guthrie, Mayor of Guelph.",
-   "published": "2026-10-15",
-   "topic": "Housing",
-   "source": "Housing, Infrastructure and Communities",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "title": "Minister Metlege Diab to make an announcement in Kitchener",
-   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/minister-metlege-diab-to-make-an-announcement-in-kitchener.html",
-   "teaser": "Minister Metlege Diab to make an announcement in Kitchener",
-   "published": "2026-10-15",
-   "topic": "Immigration & citizenship",
-   "source": "IRCC",
    "first_seen": "2026-11-24"
   }
  ]
